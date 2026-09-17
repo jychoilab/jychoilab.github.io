@@ -25,6 +25,14 @@ Contact: samonaseem@ku.edu<br>
 [Curriculum Vitae]({{ site.url}}{{ site.baseurl}}/docs/CV_NS.pdf){:target="_blank"}
 <br><br><br><br><br><br><br>
 
+<img src = "{{ site.url}}{{ site.baseurl}}/images/Team/VG.jpeg" class="img-responsive" width = "20%" style="float: left; margin-right: 10px; margin-bottom: 100px;" />
+### Vandana Gurung (Postdoctoral researcher)
+Vandana completed her Ph.D. at the University of Connecticut in the labs of Dr. Pamela Diggle and Dr. Yaowu Yuan. Her research focused on identifying the genetic and cellular processes involved in the diversification and formation of corolla tubes in Mimulus, Monkeyflowers. Her work primarily focused on establishing the role of organ boundary genes, such as CUP SHAPED COTYLEDON (CUC) in corolla tube formation and sculpting. As a postdoc at Clemson University with Dr. Daniel S. Jones, she worked on the comparative genetics and genomics of capitulum formation in Asteraceae, utilizing single-nuclei sequencing, the CRISPR-Cas9 system, plant tissue culture, and genome assembly. She is a morphologist and developmental biologist by training who is enthusiastic about understanding the genetic basis of major floral evolutionary trends in Angiosperms.
+
+Contact: vandana.gurung@ku.edu<br>
+[Curriculum Vitae]({{ site.url}}{{ site.baseurl}}/docs/CV_VandanaGurung.pdf){:target="_blank"}
+<br><br><br><br><br><br><br>
+
 <img src = "{{ site.url}}{{ site.baseurl}}/images/Team/AShametov.jpeg" class="img-responsive" width = "20%" style="float: left; margin-right: 10px; margin-bottom: 50px;" />
 ### Askhan Shametov (Graduate student)
 Khan is a Ph.D. graduate student in the Department of Ecology and Evolutionary Biology. He received a MSc from the University of Minnesota. He is interested in understanding the genomic basis of ecological and morphological diversification of Metrosideros across the Hawaiian islands. Ultimately interested in elucidating the evolutionary mechanisms of adaptive radiation allows us to understand how biological diversity arise and promote sustainable conservation strategies. 
@@ -49,17 +57,6 @@ Contact: joycecortez@ku.edu
 <br><br><br><br><br><br>
 
 <img src = "{{ site.url}}{{ site.baseurl}}/images/KULogo.png" class="img-responsive" width = "20%" style="float: left; margin-right: 10px; " />
-### Kaylynn Nguyen (Undergraduate student)
-
-<br><br><br><br><br><br><br>
-
-<img src = "{{ site.url}}{{ site.baseurl}}/images/KULogo.png" class="img-responsive" width = "20%" style="float: left; margin-right: 10px; " />
-### Minhee Koo (Undergraduate student)
-
-<br><br><br><br><br><br><br>
-
-<img src = "{{ site.url}}{{ site.baseurl}}/images/KULogo.png" class="img-responsive" width = "20%" style="float: left; margin-right: 10px; " />
-### Shayla Ho (Undergraduate student)
 
 <br><br><br><br><br><br><br>
 
@@ -72,5 +69,8 @@ Kate Hirschfeld: Undergraduate researcher (2024)<br>
 Christine Nguyen: Undergraduate researcher (2024-2026)<br>
 Cole Crenshaw: Undergraduate researcher (2025)<br>
 Thomas Bernas: Undergraduate researcher (2025-2026)<br>
+Kaylynn Nguyen: Undergraduate researcher (2025-2026)<br>
+Minhee Koo: Undergraduate researcher (2025-2026)<br>
+Shayla Ho: Undergraduate researcher (2025-2026)<br>
 
 <br><br><br><br>

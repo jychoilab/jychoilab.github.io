@@ -13,6 +13,10 @@ permalink: /publications/
 
 ### Preprints
 
+Rapid evolution and functional divergence of the monkeyflower Mimulus lewisii telomerase<br>
+**<sup>#</sup>Samo N** , **<sup>#</sup>Nguyen L** , **<sup>#</sup>Kumawat S**, **Choi JY**<br>
+[bioRxiv 2026](https://doi.org/10.64898/2026.08.05.739867){:target="_blank"}
+
 Environment-dependent selection impacts heritable developmental stability and trait canalization in rice<br>
 Dunivant TS, Calic I, Gilligan C,  Joly-Lopez Z,  **Choi JY**, Natividad M, Cabral CLU, Torres RO, Vergara GV, Franks SJ, Henry A, Purugganan M, Groen SC<br>
 [bioRxiv 2025](https://doi.org/10.1101/2025.06.13.659410){:target="_blank"}
