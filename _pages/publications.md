@@ -13,9 +13,13 @@ permalink: /publications/
 
 ### Preprints
 
-Rapid evolution and functional divergence of the monkeyflower Mimulus lewisii telomerase<br>
-**<sup>#</sup>Samo N** , **<sup>#</sup>Nguyen L** , **<sup>#</sup>Kumawat S**, **Choi JY**<br>
-[bioRxiv 2026](https://doi.org/10.64898/2026.08.05.739867){:target="_blank"}
+Combining language model embeddings and evolutionary rate covariation enhances functional inference of proteins<br>
+**Choi JY**<br>
+[bioRxiv 2026](https://doi.org/10.64898/2026.11.30.769728){:target="_blank"}
+
+Telomere length across land plants tracks warm season temperature and not life history<br>
+**<sup>#</sup>Nguyen L** and **Choi JY**<br>
+[bioRxiv 2026](https://doi.org/10.64898/2026.09.18.752638){:target="_blank"}
 
 Environment-dependent selection impacts heritable developmental stability and trait canalization in rice<br>
 Dunivant TS, Calic I, Gilligan C,  Joly-Lopez Z,  **Choi JY**, Natividad M, Cabral CLU, Torres RO, Vergara GV, Franks SJ, Henry A, Purugganan M, Groen SC<br>
@@ -23,6 +27,10 @@ Dunivant TS, Calic I, Gilligan C,  Joly-Lopez Z,  **Choi JY**, Natividad M, Cabr
 
 
 ### Articles
+
+Rapid evolution and functional divergence of the telomerase in monkeyflowers (Mimulus) with a duplicated telomerase RNA<br>
+**<sup>#</sup>Samo N** , **<sup>#</sup>Nguyen L** , **<sup>#</sup>Kumawat S**, **Choi JY**<br>
+[Genetics 2026](https://doi.org/10.1093/genetics/iyag337){:target="_blank"}
 
 Topsicle: a method for estimating telomere length from whole genome long-read sequencing data<br>
 **<sup>#</sup>Nguyen L** and **Choi JY**<br>
